@@ -1,4 +1,4 @@
-Welcome! This is the central hub for NovThon's wiki page on game creation.
+Welcome! This is the home page for NovThon's wiki manager, where we contain the list of NovThon's wiki pages.
 
 ## Latest Version
 The most recent page can be found [here](https://github.com/python-and-game/novthon/wiki/v0.2.0).
